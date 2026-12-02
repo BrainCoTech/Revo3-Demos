@@ -1584,5 +1584,31 @@ window.DEMOS = [
     },
     "src": "assets/videos/demo-74.mp4",
     "poster": "assets/posters/demo-74.jpg"
+  },
+  {
+    "id": "demo-75",
+    "addedAt": "2026-12-02",
+    "path": "16587.MP4",
+    "category": "强化学习",
+    "duration": 209.067,
+    "size": 24650796,
+    "width": 960,
+    "height": 544,
+    "codec_name": "h264",
+    "codec_type": "video",
+    "title": {
+      "zh": "连续不停转笔",
+      "en": "Continuous pen spinning"
+    },
+    "caption": {
+      "zh": "操作员把笔放到灵巧手的指间。松手后，灵巧手交替屈伸手指，让笔在指间持续旋转。",
+      "en": "An operator places a pen between the robot’s fingers. Once released, the hand alternately bends and straightens its fingers to keep the pen spinning."
+    },
+    "tag": {
+      "zh": "真机 · 指间转笔",
+      "en": "Real robot · pen spinning"
+    },
+    "src": "assets/videos/demo-75.mp4",
+    "poster": "assets/posters/demo-75.jpg"
   }
 ];
