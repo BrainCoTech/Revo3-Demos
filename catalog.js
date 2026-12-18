@@ -1776,5 +1776,31 @@ window.DEMOS = [
     },
     "src": "assets/videos/demo-81.mp4",
     "poster": "assets/posters/demo-81.jpg"
+  },
+  {
+    "id": "demo-82",
+    "addedAt": "2026-12-19",
+    "path": "demo-82.mp4",
+    "category": "强化学习",
+    "duration": 45.0,
+    "size": 26150006,
+    "width": 1920,
+    "height": 1080,
+    "codec_name": "h264",
+    "codec_type": "video",
+    "title": {
+      "zh": "Revo3 单手还原魔方（横屏版）",
+      "en": "Revo3 solves a Rubik’s Cube one-handed (widescreen)"
+    },
+    "caption": {
+      "zh": "同一套强化学习策略控制 Revo3 灵巧手，单手还原三个品牌的三阶魔方。分屏画面对比不同打乱状态下的握姿调整和单层转动，右上角标注各段播放速度。",
+      "en": "A single reinforcement learning policy controls the Revo3 hand as it solves 3×3 cubes from three brands. Split-screen views compare grip changes and layer turns across different scrambles. Playback speed appears in the upper right."
+    },
+    "tag": {
+      "zh": "真机 · 单手解魔方 · 多品牌",
+      "en": "Real robot · one-handed cube solving · multiple brands"
+    },
+    "src": "assets/videos/demo-82.mp4",
+    "poster": "assets/posters/demo-82.jpg"
   }
 ];
