@@ -1610,5 +1610,57 @@ window.DEMOS = [
     },
     "src": "assets/videos/demo-75.mp4",
     "poster": "assets/posters/demo-75.jpg"
+  },
+  {
+    "id": "demo-76",
+    "addedAt": "2026-12-19",
+    "path": "demo-76.mp4",
+    "category": "强化学习",
+    "duration": 104.666667,
+    "size": 22832863,
+    "width": 720,
+    "height": 1280,
+    "codec_name": "h264",
+    "codec_type": "video",
+    "title": {
+      "zh": "强化学习解魔方",
+      "en": "Solving a Rubik’s Cube with reinforcement learning"
+    },
+    "caption": {
+      "zh": "Revo3 灵巧手单手托住三阶魔方，交替用手指固定魔方、拨动单层，再调整掌中握姿，接着转动下一面。",
+      "en": "A Revo3 hand steadies a Rubik’s Cube, turns one layer with its fingertips, then shifts its grip to turn the next face."
+    },
+    "tag": {
+      "zh": "真机 · 强化学习 · 解魔方",
+      "en": "Real robot · reinforcement learning · Rubik’s Cube"
+    },
+    "src": "assets/videos/demo-76.mp4",
+    "poster": "assets/posters/demo-76.jpg"
+  },
+  {
+    "id": "demo-77",
+    "addedAt": "2026-12-19",
+    "path": "demo-77.mp4",
+    "category": "agent",
+    "duration": 40.516667,
+    "size": 18854321,
+    "width": 1920,
+    "height": 1080,
+    "codec_name": "h264",
+    "codec_type": "video",
+    "title": {
+      "zh": "RevoAgent：挂耳机与安装灯泡",
+      "en": "RevoAgent hangs headphones and installs a light bulb"
+    },
+    "caption": {
+      "zh": "机器人按指令将耳机挂上支架，再拿起灯座、拧入灯泡并放回桌面。右侧对话窗口同步显示 System 2 如何拆解任务，以及 System 1 正在执行的动作。视频部分片段加速播放。",
+      "en": "The robot hangs headphones on a stand, then picks up a socket, screws in a bulb and sets it back down. The chat panel shows how System 2 breaks down each instruction and which action System 1 executes. Parts of the video are sped up."
+    },
+    "tag": {
+      "zh": "真机 · 任务规划 · 双手操作",
+      "en": "Real robot · task planning · bimanual manipulation"
+    },
+    "src": "assets/videos/demo-77.mp4",
+    "poster": "assets/posters/demo-77.jpg"
   }
 ];
