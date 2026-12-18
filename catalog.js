@@ -1750,5 +1750,31 @@ window.DEMOS = [
       "触觉",
       "强化学习"
     ]
+  },
+  {
+    "id": "demo-81",
+    "addedAt": "2026-12-19",
+    "path": "demo-81.mp4",
+    "category": "强化学习",
+    "duration": 88.0,
+    "size": 34082155,
+    "width": 1280,
+    "height": 720,
+    "codec_name": "h264",
+    "codec_type": "video",
+    "title": {
+      "zh": "Revo3 灵巧手转笔（一镜到底 · 原速）",
+      "en": "Revo3 pen spinning in one continuous take"
+    },
+    "caption": {
+      "zh": "一键启转后，Revo3 灵巧手通过手指交替屈伸，让笔在指间连续旋转。操作者可控制正转、反转和急停。全程一镜到底，按原速播放。",
+      "en": "With one button press, the Revo3 hand starts spinning a pen between its fingers. The operator can switch between forward and reverse rotation or stop the pen abruptly. The entire demonstration is shown in one continuous take at original speed."
+    },
+    "tag": {
+      "zh": "真机 · 指间转笔 · 原速播放",
+      "en": "Real robot · pen spinning · real time"
+    },
+    "src": "assets/videos/demo-81.mp4",
+    "poster": "assets/posters/demo-81.jpg"
   }
 ];
