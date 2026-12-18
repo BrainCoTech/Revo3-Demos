@@ -1720,5 +1720,35 @@ window.DEMOS = [
     "projectUrl": "https://richadoxy.github.io/monocatch/",
     "codeUrl": "https://github.com/Richadoxy/monocatch",
     "paperUrl": "https://arxiv.org/abs/2612.26945"
+  },
+  {
+    "id": "demo-80",
+    "addedAt": "2026-12-19",
+    "path": "RevoSim-触觉仿真.mp4",
+    "category": "触觉",
+    "duration": 75.5,
+    "size": 22262924,
+    "width": 1920,
+    "height": 1080,
+    "codec_name": "h264",
+    "codec_type": "video",
+    "title": {
+      "zh": "RevoSim 触觉仿真与掌内操作",
+      "en": "RevoSim tactile simulation and in-hand manipulation"
+    },
+    "caption": {
+      "zh": "羽毛拂过掌心，带纹理的球体压上指尖，画面同步显示掌心压力、指尖形变、触觉标记点位移和六维力与力矩。转笔和掌内转动骰子的片段展示了手指换位时接触区域的变化。",
+      "en": "A feather brushes the palm and a textured ball presses against a fingertip. The video shows palm pressure, fingertip deformation, tactile marker motion, and force and torque along three axes. Pen spinning and in-hand dice rotation show how contact shifts as the fingers reposition."
+    },
+    "tag": {
+      "zh": "仿真 · 多模态触觉 · 掌内操作",
+      "en": "Simulation · multimodal tactile sensing · in-hand manipulation"
+    },
+    "src": "assets/videos/demo-80.mp4",
+    "poster": "assets/posters/demo-80.jpg",
+    "categories": [
+      "触觉",
+      "强化学习"
+    ]
   }
 ];
