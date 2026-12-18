@@ -13,12 +13,12 @@
  ];
  let lang='zh';try{lang=localStorage.getItem('revo3-language')||'zh'}catch{}if(!['zh','en'].includes(lang))lang='zh';
  let selected='all';const grid=document.querySelector('#demo-grid'),nav=document.querySelector('#categories');
- const order=[77,76,36,56,59,55,52,46,45,47,71,60,15,14,61,2,70,49,50,69,64,44,40,75,65,68,66,67,35,10,48,7,37,42,43,4,32,38,57,63,72,21,34,5,1,8,74,73,31,33,62,19,20,41,22,17,23,24,26,27,30,13];
+ const order=[77,76,78,79,36,56,59,55,52,46,45,47,71,60,15,14,61,2,70,49,50,69,64,44,40,75,65,68,66,67,35,10,48,7,37,42,43,4,32,38,57,63,72,21,34,5,1,8,74,73,31,33,62,19,20,41,22,17,23,24,26,27,30,13];
  const demos=order.map(n=>window.DEMOS.find(d=>d.id===`demo-${String(n).padStart(2,'0')}`));
  const categories=d=>d.categories||[d.category];
  const belongs=(d,category)=>categories(d).includes(category);
  const categoryRanks = {
-  '强化学习': new Map([['demo-76', -2], ['demo-75', -1]]),
+  '强化学习': new Map([['demo-76', -4], ['demo-78', -3], ['demo-79', -2], ['demo-75', -1]]),
   '数据采集': new Map([['demo-71', -1], ['demo-55', 1], ['demo-52', 2], ['demo-46', 3]]),
   '触觉': new Map([['demo-63', -2], ['demo-72', -1]])
  };
@@ -132,7 +132,11 @@
    const time=document.createElement('span');time.className='duration';time.textContent=duration(d.duration);wrap.append(time);
    const copy=document.createElement('div');copy.className='demo-copy';const meta=document.createElement('p');meta.className='demo-meta';const labels=categories(d).map(category=>groups.find(g=>g[0]===category)[lang==='zh'?1:2]);meta.textContent=`${labels.join(' · ')} / ${d.tag[lang]}`;
    const title=document.createElement('h3');title.textContent=d.title[lang];const cap=document.createElement('p');cap.className='caption';cap.textContent=d.caption[lang];
-   const links=document.createElement('div');links.className='demo-links';const open=document.createElement('a');open.href=d.src;open.target='_blank';open.rel='noopener';open.textContent=text('打开视频 ↗','Open video ↗');const download=document.createElement('a');download.href=d.src;download.download=d.title[lang]+'.mp4';download.textContent=text('下载视频 ↓','Download video ↓');links.append(open,download);if(d.codeUrl){const code=document.createElement('a');code.href=d.codeUrl;code.target='_blank';code.rel='noopener';code.textContent=text('代码开源 ↗','Source code ↗');links.append(code);}if(selected==='all' && d.addedAt){
+   const links=document.createElement('div');links.className='demo-links';const open=document.createElement('a');open.href=d.src;open.target='_blank';open.rel='noopener';open.textContent=text('打开视频 ↗','Open video ↗');const download=document.createElement('a');download.href=d.src;download.download=d.title[lang]+'.mp4';download.textContent=text('下载视频 ↓','Download video ↓');links.append(open,download);for(const [url,label] of [[d.projectUrl,text('项目主页 ↗','Project ↗')],[d.codeUrl,d.projectUrl?'GitHub ↗':text('代码开源 ↗','Source code ↗')],[d.paperUrl,text('论文 ↗','Paper ↗')]]){
+    if(!url)continue;
+    const link=document.createElement('a');link.href=url;link.target='_blank';link.rel='noopener';link.textContent=label;links.append(link);
+   }
+   if(selected==='all' && d.addedAt){
     const date=document.createElement('time');
     date.className='added-date';
     date.dateTime=d.addedAt.slice(0,10);

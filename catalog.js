@@ -1662,5 +1662,63 @@ window.DEMOS = [
     },
     "src": "assets/videos/demo-77.mp4",
     "poster": "assets/posters/demo-77.jpg"
+  },
+  {
+    "id": "demo-78",
+    "addedAt": "2026-12-19",
+    "path": "demo-78.mp4",
+    "category": "强化学习",
+    "duration": 26.0,
+    "size": 13937552,
+    "width": 1920,
+    "height": 1080,
+    "codec_name": "h264",
+    "codec_type": "video",
+    "title": {
+      "zh": "MonoCatch 单目接物集锦",
+      "en": "MonoCatch highlights"
+    },
+    "caption": {
+      "zh": "机器人仅凭一台 RGB 相机追踪空中飞来的物体，移动机械臂并合拢手指接住目标。慢放镜头展示了物体落入掌心时的手指动作。",
+      "en": "Using a single RGB camera, the robot tracks objects in flight, moves its arm and closes its fingers to catch them. Slow motion shows the fingers closing as each object reaches the palm."
+    },
+    "tag": {
+      "zh": "真机 · 单目视觉 · 动态抓取",
+      "en": "Real robot · monocular vision · dynamic catching"
+    },
+    "src": "assets/videos/demo-78.mp4",
+    "poster": "assets/posters/demo-78.jpg",
+    "projectUrl": "https://richadoxy.github.io/monocatch/",
+    "codeUrl": "https://github.com/Richadoxy/monocatch",
+    "paperUrl": "https://arxiv.org/abs/2612.26945"
+  },
+  {
+    "id": "demo-79",
+    "addedAt": "2026-12-19",
+    "path": "demo-79.mp4",
+    "category": "强化学习",
+    "duration": 37.2,
+    "size": 16798550,
+    "width": 1920,
+    "height": 1080,
+    "codec_name": "h264",
+    "codec_type": "video",
+    "title": {
+      "zh": "MonoCatch 双视角接物与目标追踪",
+      "en": "MonoCatch dual view and object tracking"
+    },
+    "caption": {
+      "zh": "左侧展示机械臂接住沙包、方块等物体的过程，右侧同步显示 RGB 相机画面中的目标位置。对照两个视角，可以看到灵巧手如何随目标移动并完成抓取。",
+      "en": "The left view shows the robot catching objects such as beanbags and blocks. The right view tracks each object in the RGB image, showing how the hand moves to intercept it."
+    },
+    "tag": {
+      "zh": "真机 · 双视角 · 实时追踪",
+      "en": "Real robot · dual view · real-time tracking"
+    },
+    "src": "assets/videos/demo-79.mp4",
+    "poster": "assets/posters/demo-79.jpg",
+    "projectUrl": "https://richadoxy.github.io/monocatch/",
+    "codeUrl": "https://github.com/Richadoxy/monocatch",
+    "paperUrl": "https://arxiv.org/abs/2612.26945"
   }
 ];
