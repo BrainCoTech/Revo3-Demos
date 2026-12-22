@@ -369,7 +369,7 @@ window.DEMOS = [
   },
   {
     "id": "demo-21",
-    "addedAt": "2026-09-29T01:52:55+08:00",
+    "addedAt": "2026-08-27",
     "path": "触觉/revo3-伟钛视触觉-箭头上位机.MP4",
     "category": "触觉",
     "duration": 18.5,
