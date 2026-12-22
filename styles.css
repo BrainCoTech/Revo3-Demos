@@ -218,3 +218,12 @@ a.ecosystem-node:hover{border-color:#4d8997;background:#eff7f7}
  .timeline-links a::before,.timeline-links a span{display:none}
  .timeline-month{scroll-margin-top:65px}
 }
+
+.nav-right>a{white-space:nowrap}
+@media(max-width:480px){
+ .topnav{display:grid;grid-template-columns:1fr auto;row-gap:8px;padding-block:12px}
+ .nav-right{display:contents}
+ .topnav .languages{grid-area:1/2;justify-self:end}
+ .topnav .nav-right>a{font-size:14px;padding-block:6px}
+ .topnav .nav-right>a+a{justify-self:end}
+}
