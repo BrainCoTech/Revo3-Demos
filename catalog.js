@@ -1587,7 +1587,7 @@ window.DEMOS = [
   },
   {
     "id": "demo-77",
-    "addedAt": "2026-12-19",
+    "addedAt": "2026-12-09",
     "path": "demo-77.mp4",
     "category": "agent",
     "duration": 40.516667,
