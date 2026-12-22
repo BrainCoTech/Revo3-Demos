@@ -272,7 +272,7 @@
     section.className='timeline-month';
     const link=document.createElement('a');
     link.href='#'+section.id;
-    link.textContent=monthLabel+' · '+items.filter(x=>x.addedAt?.startsWith(month)).length;
+    link.textContent=monthLabel;
     if(focus){
      const topic=document.createElement('span');
      topic.textContent=focus[lang];
