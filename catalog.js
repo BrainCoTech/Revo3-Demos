@@ -209,7 +209,7 @@ window.DEMOS = [
   },
   {
     "id": "demo-13",
-    "addedAt": "2026-09-29T01:52:55+08:00",
+    "addedAt": "2026-07-03",
     "path": "强化学习/弹钢琴1.mp4",
     "category": "real-to-sim",
     "duration": 6.4,
@@ -446,32 +446,6 @@ window.DEMOS = [
     "poster": "assets/posters/demo-23.jpg"
   },
   {
-    "id": "demo-24",
-    "addedAt": "2026-09-29T01:52:55+08:00",
-    "path": "revotron_008_presentation.mp4",
-    "category": "real-to-sim",
-    "duration": 200.426,
-    "size": 94000845,
-    "codec_name": "h264",
-    "codec_type": "video",
-    "width": 1920,
-    "height": 1080,
-    "title": {
-      "zh": "Slow Boat to China",
-      "en": "Slow Boat to China"
-    },
-    "caption": {
-      "zh": "双手钢琴演奏，多视角仿真回放。",
-      "en": "Simulated piano performance from multiple views."
-    },
-    "tag": {
-      "zh": "仿真 · 有声",
-      "en": "Simulation · Audio"
-    },
-    "src": "assets/videos/demo-24.mp4?v=compressed-1",
-    "poster": "assets/posters/demo-24.jpg"
-  },
-  {
     "id": "demo-26",
     "addedAt": "2026-09-29T01:52:55+08:00",
     "path": "revotron_003_presentation.mp4",
@@ -525,7 +499,7 @@ window.DEMOS = [
   },
   {
     "id": "demo-30",
-    "addedAt": "2026-09-29T01:52:55+08:00",
+    "addedAt": "2026-09-21",
     "path": "revotron_013_presentation.mp4",
     "duration": 192.32,
     "size": 92396307,
