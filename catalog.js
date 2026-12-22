@@ -1617,7 +1617,7 @@ window.DEMOS = [
     "path": "demo-78.mp4",
     "category": "强化学习",
     "duration": 100.828333,
-    "size": 24888908,
+    "size": 25747726,
     "width": 1280,
     "height": 720,
     "codec_name": "h264",
@@ -1634,7 +1634,7 @@ window.DEMOS = [
       "zh": "真机 · 单目视觉 · 动态抓取",
       "en": "Real robot · monocular vision · dynamic catching"
     },
-    "src": "assets/videos/demo-78.mp4?v=mono2",
+    "src": "assets/videos/demo-78.mp4?v=sound1",
     "poster": "assets/posters/demo-78.jpg",
     "projectUrl": "https://richadoxy.github.io/monocatch/",
     "codeUrl": "https://github.com/Richadoxy/monocatch",
@@ -1675,7 +1675,7 @@ window.DEMOS = [
     "path": "RevoSim-触觉仿真.mp4",
     "category": "触觉",
     "duration": 75.5,
-    "size": 22262924,
+    "size": 24730795,
     "width": 1920,
     "height": 1080,
     "codec_name": "h264",
@@ -1692,7 +1692,7 @@ window.DEMOS = [
       "zh": "仿真 · 多模态触觉 · 掌内操作",
       "en": "Simulation · multimodal tactile sensing · in-hand manipulation"
     },
-    "src": "assets/videos/demo-80.mp4",
+    "src": "assets/videos/demo-80.mp4?v=sound1",
     "poster": "assets/posters/demo-80.jpg",
     "categories": [
       "触觉",
@@ -1705,7 +1705,7 @@ window.DEMOS = [
     "path": "demo-81.mp4",
     "category": "强化学习",
     "duration": 88.0,
-    "size": 34082155,
+    "size": 36280613,
     "width": 1280,
     "height": 720,
     "codec_name": "h264",
@@ -1722,7 +1722,7 @@ window.DEMOS = [
       "zh": "真机 · 指间转笔 · 原速播放",
       "en": "Real robot · pen spinning · real time"
     },
-    "src": "assets/videos/demo-81.mp4",
+    "src": "assets/videos/demo-81.mp4?v=sound1",
     "poster": "assets/posters/demo-81.jpg"
   },
   {
@@ -1731,7 +1731,7 @@ window.DEMOS = [
     "path": "demo-82.mp4",
     "category": "强化学习",
     "duration": 45.0,
-    "size": 26150006,
+    "size": 27416233,
     "width": 1920,
     "height": 1080,
     "codec_name": "h264",
@@ -1748,7 +1748,7 @@ window.DEMOS = [
       "zh": "真机 · 单手解魔方 · 多品牌",
       "en": "Real robot · one-handed cube solving · multiple brands"
     },
-    "src": "assets/videos/demo-82.mp4",
+    "src": "assets/videos/demo-82.mp4?v=sound1",
     "poster": "assets/posters/demo-82.jpg"
   }
 ];
