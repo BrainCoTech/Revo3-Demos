@@ -901,32 +901,6 @@ window.DEMOS = [
     "poster": "assets/posters/demo-46.jpg"
   },
   {
-    "id": "demo-47",
-    "addedAt": "2026-10-21T00:41:19+08:00",
-    "path": "6ed8fdf9f1ae8393ee484708a572b7f7.mp4",
-    "category": "数据采集",
-    "duration": 12.566667,
-    "size": 2419653,
-    "codec_name": "h264",
-    "codec_type": "video",
-    "width": 720,
-    "height": 1280,
-    "title": {
-      "zh": "把灯泡拧下来",
-      "en": "Unscrewing a light bulb"
-    },
-    "caption": {
-      "zh": "在人手辅助固定灯座的情况下，灵巧手抓住灯泡，通过手指与手腕配合旋转，将灯泡从灯座上拧下。视频按原速播放。",
-      "en": "With a person holding the lamp base steady, the dexterous hand grasps the bulb and coordinates finger and wrist motion to unscrew it from the socket. Shown at original speed."
-    },
-    "tag": {
-      "zh": "真机 · 原速 · 无声",
-      "en": "Real robot · original speed · no audio"
-    },
-    "src": "assets/videos/demo-47.mp4?v=data-tasks-1",
-    "poster": "assets/posters/demo-47.jpg"
-  },
-  {
     "id": "demo-48",
     "addedAt": "2026-10-21T00:44:55+08:00",
     "path": "灵巧狗.mp4",
