@@ -27,7 +27,7 @@ window.DEMOS = [
   },
   {
     "id": "demo-02",
-    "addedAt": "2026-09-29T01:52:55+08:00",
+    "addedAt": "2026-09-15",
     "path": "Ego数据处理/revotron-egodex-structures-teleop-posture-review.mp4",
     "category": "Ego数据处理",
     "duration": 16.933333,
@@ -261,7 +261,7 @@ window.DEMOS = [
   },
   {
     "id": "demo-15",
-    "addedAt": "2026-09-29T01:52:55+08:00",
+    "addedAt": "2026-08-26",
     "path": "模仿学习/revotron-两物体泛化位置-RTC.MP4",
     "category": "模仿学习",
     "duration": 45.333333,
@@ -685,7 +685,7 @@ window.DEMOS = [
   },
   {
     "id": "demo-36",
-    "addedAt": "2026-10-06T11:06:45+08:00",
+    "addedAt": "2026-08-25",
     "path": "/Users/xulixin/强脑机器人算法Demo/高效采集数据.mp4",
     "category": "数据采集",
     "categories": [
