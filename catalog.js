@@ -1724,5 +1724,32 @@ window.DEMOS = [
     },
     "src": "assets/videos/demo-82.mp4?v=sound1",
     "poster": "assets/posters/demo-82.jpg"
+  },
+  {
+    "id": "demo-83",
+    "addedAt": "2026-12-22",
+    "path": "REVEAL-vertical-EN-music-groove-4K.mp4",
+    "category": "强化学习",
+    "duration": 30,
+    "size": 16653683,
+    "width": 1080,
+    "height": 1920,
+    "codec_name": "h264",
+    "codec_type": "video",
+    "title": {
+      "zh": "REVEAL：语言引导的掌内操作",
+      "en": "REVEAL: Agentic In-Hand Manipulation"
+    },
+    "caption": {
+      "zh": "Revo3 灵巧手按指令将小鸭的喙转向右侧、让字母方块露出 B 面，并在骰子和标记球上找出指定图案。System 2 结合指令、图像和操作历史选择目标，System 0 连续控制手指转动物体。",
+      "en": "Revo3 turns a toy duck’s beak to the right, shows the B face of a letter cube and finds specific markings on a die and a ball. System 2 uses the instruction, camera view and action history to select a target. System 0 controls the fingers as they turn the object."
+    },
+    "tag": {
+      "zh": "真机 · 语言指令 · 掌内操作",
+      "en": "Real robot · language instructions · in-hand manipulation"
+    },
+    "src": "assets/videos/demo-83.mp4",
+    "download4k": "assets/videos/demo-83-4k.mp4",
+    "poster": "assets/posters/demo-83.jpg"
   }
 ];
