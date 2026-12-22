@@ -13,7 +13,7 @@
  ];
  let lang='zh';try{lang=localStorage.getItem('revo3-language')||'zh'}catch{}if(!['zh','en'].includes(lang))lang='zh';
  let selected='all';const grid=document.querySelector('#demo-grid'),nav=document.querySelector('#categories');
- const order=[77,76,82,78,79,80,36,56,59,55,52,46,45,47,71,60,15,14,61,2,70,49,50,69,64,44,40,81,75,65,68,66,67,35,10,48,7,37,42,43,4,32,38,57,63,72,21,34,5,1,8,74,73,31,33,62,19,20,41,22,17,23,26,27,30,13];
+ const order=[77,76,82,78,79,80,36,56,59,55,52,46,45,47,71,60,15,14,61,2,70,49,50,69,64,44,40,81,75,65,68,66,67,35,10,48,7,37,42,43,4,32,38,57,63,72,21,34,5,1,8,74,73,31,33,62,19,20,41,22,17,23,27,30,13];
  const demos=order.map(n=>window.DEMOS.find(d=>d.id===`demo-${String(n).padStart(2,'0')}`));
  const categories=d=>d.categories||[d.category];
  const belongs=(d,category)=>categories(d).includes(category);
@@ -60,14 +60,89 @@
    detailEn: 'RL cube solving, MonoCatch dynamic catching, RevoSim tactile simulation and RevoAgent multi-task planning take the focus.'
   }
  };
+ const $=s=>document.querySelector(s);
+ const highlights=[
+ [77,'RevoAgent','RevoAgent','从挂上耳机到装好灯泡，对照语言指令、任务拆解和机器人动作。','Follow instructions, planning and execution as the robot hangs headphones and installs a bulb.'],
+ [82,'单手还原魔方','Cube solving','一套策略，三个品牌的魔方。对照不同打乱状态下的换握与转动。','One policy, three cube brands. Compare how the hand changes its grip and turns each layer.'],
+ [78,'单目接物','MonoCatch','一台 RGB 相机追踪飞来的物体，机械臂移动到落点，手指合拢接住目标。','A single RGB camera tracks each throw as the robot moves to intercept it.'],
+ [81,'连续转笔','Pen spinning','一镜到底，原速展示指间转笔的启动、正反转切换和急停。','One continuous take shows the pen starting, changing direction and stopping on command.'],
+ [80,'触觉仿真','Tactile simulation','羽毛拂过掌心，球体压上指尖。观察接触压力与指尖形变如何随动作变化。','See how a feather brushing the palm and a sphere pressing against a fingertip change pressure and deformation.'],
+ [65,'掌内姿态调整','REVEAL','从小鸭到音箱，手指交替支撑，把不同形状的物体转到指定朝向。','Watch the fingers shift their grip to orient a toy duck, a speaker and other objects.']
+ ].map(([n,...v])=>[demos.find(d=>d.id==='demo-'+n),...v]);
+ const highlightImage=d=>d.id==='demo-80'?'hero.jpg':d.poster;
+ let hero=0;
+ function feature(i,move=false){
+  hero=(i+highlights.length)%highlights.length;
+  const [d,,,zh,en]=highlights[hero];
+  $('#still').src=highlightImage(d);$('.visual').classList.toggle('feather',d.id==='demo-80');
+  $('#heroName').textContent=d.title[lang];$('#heroCopy').textContent=text(zh,en);
+  $('#watch small').textContent=duration(d.duration);
+  $('#counter').textContent='0'+(hero+1)+' / 06';
+  const strip=$('#strip');
+  [...strip.children].forEach((b,j)=>b.setAttribute('aria-pressed',j===hero));
+  if(move){const b=strip.children[hero];strip.scrollTo({left:b.offsetLeft-strip.offsetLeft-(strip.clientWidth-b.clientWidth)/2,behavior:'smooth'})}
+ }
+ function drawReel(){
+  $('#strip').replaceChildren(...highlights.map(([d,zh,en],i)=>{
+   const b=document.createElement('button');b.innerHTML='<img alt=""><span></span>';b.firstChild.src=highlightImage(d);b.lastChild.textContent=text(zh,en);b.onclick=()=>feature(i,true);return b
+  }));feature(hero);
+ }
+ $('#prev').onclick=()=>feature(hero-1,true);$('#next').onclick=()=>feature(hero+1,true);
+ $('#watch').onclick=()=>play(highlights[hero][0],null,$('#watch'),highlights.map(x=>x[0]));
+ const tests=[
+ ['真机','Real robot',d=>/真机|真实传感器/.test(d.tag.zh)],
+ ['仿真','Simulation',d=>d.tag.zh.includes('仿真')||d.id==='demo-04'],
+ ['代码开源','Code',d=>!!d.codeUrl],
+ ['论文','Paper',d=>!!d.paperUrl]
+ ];
+ const active=new Set();
+ function filterItems(items){
+  const words=$('#query').value.toLowerCase().trim().split(/\s+/);
+  return items.filter(d=>{
+   const body=[...Object.values(d.title),...Object.values(d.caption),...Object.values(d.tag),...categories(d).flatMap(k=>groups.find(g=>g[0]===k).slice(1,3))].join(' ').toLowerCase();
+   return words.every(w=>body.includes(w))&&[...active].every(i=>tests[i][2](d))
+  })
+ }
+ function controls(){
+  const q=$('#query');q.placeholder=text('搜索演示，如魔方、触觉、MonoCatch','Search demos, e.g. cube, tactile, MonoCatch');q.setAttribute('aria-label',q.placeholder);
+  $('#filters').replaceChildren(...tests.map(([zh,en],i)=>{
+   const b=document.createElement('button');b.textContent=text(zh,en);b.setAttribute('aria-pressed',active.has(i));b.onclick=()=>{
+    if(active.has(i))active.delete(i);else{if(i<2)active.delete(1-i);active.add(i)}
+    controls();renderCollection();$('#filters').children[i].focus({preventScroll:true})
+   };return b
+  }))
+ }
+ $('#query').oninput=()=>renderCollection();
+ $('#clear').onclick=()=>{active.clear();$('#query').value='';selected='all';render();$('#categories').scrollLeft=0};
+ function share(d){
+  const b=document.createElement('button');b.className='copyLink';const label=text('复制链接','Copy link');b.textContent=label;
+  b.onclick=async()=>{const u=new URL(location.href);u.hash=d.id;try{await navigator.clipboard.writeText(u.href);b.textContent=text('已复制','Copied');setTimeout(()=>b.textContent=label,1600)}catch{prompt(label,u.href)}};return b
+ }
+ let hoverStop=()=>{};
+ function preview(wrap,d){
+  if(!matchMedia('(hover:hover) and (pointer:fine)').matches||matchMedia('(prefers-reduced-motion: reduce)').matches||navigator.connection?.saveData)return;
+  let timer,v;
+  function stop(){clearTimeout(timer);if(v){v.pause();v.removeAttribute('src');v.load();v.remove();v=null}}
+  wrap.onmouseenter=()=>{hoverStop();hoverStop=stop;timer=setTimeout(()=>{
+   if(!wrap.isConnected||player.open)return;
+   v=document.createElement('video');v.muted=true;v.playsInline=true;v.src=d.src;v.className='hoverclip';wrap.prepend(v);
+   v.onplaying=()=>v?.classList.add('ready');v.play().catch(()=>{});
+  },500)};wrap.onmouseleave=stop
+ }
+ function openShared(){
+  const d=demos.find(d=>'#'+d.id===location.hash);if(!d||player.open)return;
+  if(!selectedDemos().includes(d))$('#clear').click();
+  const card=document.getElementById(d.id);card.scrollIntoView({block:'center'});play(d,null,card.querySelector('button'))
+ }
+
  function selectedDemos(){
-  if(selected==='all')return chronologicalDemos;
+  if(selected==='all')return filterItems(chronologicalDemos);
   const matches=demos.filter(d=>belongs(d,selected));
   const ranks=categoryRanks[selected];
   if(ranks){
    matches.sort((a,b)=>(ranks.get(a.id) ?? 0) - (ranks.get(b.id) ?? 0));
   }
-  return matches;
+  return filterItems(matches);
  }
  const text=(zh,en)=>lang==='zh'?zh:en;
  const duration=d=>`${Math.floor(d/60)}:${String(Math.floor(d%60)).padStart(2,'0')}`;
@@ -103,8 +178,8 @@
   status.textContent='';screen.poster=d.poster;screen.setAttribute('aria-label',d.title[lang]);
   screen.play().catch(()=>{if(player.open&&version===loadVersion)status.textContent=text('点击视频中的播放按钮继续。','Press play in the video to continue.')});
  }
- function play(d,wrap,button){
-  pauseAll();playlist=selectedDemos();returnFocus=button;
+ function play(d,wrap,button,list){hoverStop();
+  pauseAll();playlist=list||selectedDemos();returnFocus=button;
   player.querySelector('.showcase-close').textContent=text('关闭 ✕','Close ✕');
   player.querySelector('.showcase-prev').textContent=text('← 上一段','← Previous');player.querySelector('.showcase-next').textContent=text('下一段 →','Next →');
   player.querySelector('.showcase-controls label span').textContent=text('自动连播 · 循环','Autoplay · Loop');
@@ -133,7 +208,7 @@
   groups.forEach(g=>{const b=document.createElement('button');b.type='button';b.setAttribute('aria-pressed',g[0]===selected);b.append(document.createTextNode(g[lang==='zh'?1:2]));const count=document.createElement('small');count.textContent=g[0]==='all'?demos.length:demos.filter(d=>belongs(d,g[0])).length;b.append(count);b.addEventListener('click',()=>{selected=g[0];render();nav.querySelector('[aria-pressed=true]').focus({preventScroll:true})});nav.append(b)});
   const g=groups.find(g=>g[0]===selected);document.querySelector('#section-kicker').textContent=selected==='all'?'THE DEMO COLLECTION':`${String(groups.indexOf(g)).padStart(2,'0')} / REVO3 DEMOS`;
   document.querySelector('#section-title').textContent=g[lang==='zh'?1:2];document.querySelector('#section-description').textContent=g[lang==='zh'?3:4];
-  renderCollection();
+  drawReel();controls();renderCollection();
  }
  function demoCard(d,i){
    const card=document.createElement('article');card.className='demo';card.id=d.id;
@@ -153,12 +228,16 @@
     date.textContent=date.dateTime;
     copy.append(date);
    }
-   copy.append(meta,title,cap,links);card.append(wrap,copy);return card;
+   preview(wrap,d);links.append(share(d));copy.append(meta,title,cap,links);card.append(wrap,copy);return card;
  }
  const timeline=document.querySelector('#timeline');
  function renderCollection(){
   const items=selectedDemos();
-  const all=selected==='all';
+  hoverStop();
+  const all=selected==='all'&&!active.size&&!$('#query').value.trim();
+  $('#total').textContent=text(items.length+' 条结果',items.length+' results');
+  $('#clear').hidden=all;$('#empty').hidden=!!items.length;
+
   timeline.hidden=!all;
   timeline.replaceChildren();
   grid.replaceChildren();
@@ -193,7 +272,7 @@
     section.className='timeline-month';
     const link=document.createElement('a');
     link.href='#'+section.id;
-    link.textContent=monthLabel;
+    link.textContent=monthLabel+' · '+items.filter(x=>x.addedAt?.startsWith(month)).length;
     if(focus){
      const topic=document.createElement('span');
      topic.textContent=focus[lang];
@@ -218,7 +297,7 @@
   });
  }
  document.querySelectorAll('[data-lang]').forEach(b=>b.addEventListener('click',()=>{lang=b.dataset.lang;try{localStorage.setItem('revo3-language',lang)}catch{}render()}));
- document.addEventListener('visibilitychange',()=>{if(!document.hidden&&player.open)keepAwake();else if(document.hidden&&!player.open)pauseAll()});render();
+ document.addEventListener('visibilitychange',()=>{if(!document.hidden&&player.open)keepAwake();else if(document.hidden&&!player.open)pauseAll()});render();window.addEventListener("hashchange",openShared);openShared();
 })();
 
 // Animate native disclosures while retaining keyboard and no-JavaScript support.

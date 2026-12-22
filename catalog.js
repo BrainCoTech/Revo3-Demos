@@ -446,32 +446,6 @@ window.DEMOS = [
     "poster": "assets/posters/demo-23.jpg"
   },
   {
-    "id": "demo-26",
-    "addedAt": "2026-09-29T01:52:55+08:00",
-    "path": "revotron_003_presentation.mp4",
-    "category": "real-to-sim",
-    "duration": 193.365,
-    "size": 84660619,
-    "codec_name": "h264",
-    "codec_type": "video",
-    "width": 1920,
-    "height": 1080,
-    "title": {
-      "zh": "巴赫｜第六英国组曲：加沃特舞曲",
-      "en": "Bach — English Suite No. 6: Gavotte"
-    },
-    "caption": {
-      "zh": "双手演奏加沃特舞曲，BWV 811。",
-      "en": "A simulated performance of the Gavotte, BWV 811."
-    },
-    "tag": {
-      "zh": "仿真 · 有声",
-      "en": "Simulation · Audio"
-    },
-    "src": "assets/videos/demo-26.mp4?v=compressed-1",
-    "poster": "assets/posters/demo-26.jpg"
-  },
-  {
     "id": "demo-27",
     "addedAt": "2026-09-29T01:52:55+08:00",
     "path": "revotron_007_presentation.mp4",
@@ -1642,10 +1616,10 @@ window.DEMOS = [
     "addedAt": "2026-12-19",
     "path": "demo-78.mp4",
     "category": "强化学习",
-    "duration": 26.0,
-    "size": 13937552,
-    "width": 1920,
-    "height": 1080,
+    "duration": 100.828333,
+    "size": 24888908,
+    "width": 1280,
+    "height": 720,
     "codec_name": "h264",
     "codec_type": "video",
     "title": {
@@ -1660,7 +1634,7 @@ window.DEMOS = [
       "zh": "真机 · 单目视觉 · 动态抓取",
       "en": "Real robot · monocular vision · dynamic catching"
     },
-    "src": "assets/videos/demo-78.mp4",
+    "src": "assets/videos/demo-78.mp4?v=mono2",
     "poster": "assets/posters/demo-78.jpg",
     "projectUrl": "https://richadoxy.github.io/monocatch/",
     "codeUrl": "https://github.com/Richadoxy/monocatch",
@@ -1763,8 +1737,8 @@ window.DEMOS = [
     "codec_name": "h264",
     "codec_type": "video",
     "title": {
-      "zh": "Revo3 单手还原魔方（横屏版）",
-      "en": "Revo3 solves a Rubik’s Cube one-handed (widescreen)"
+      "zh": "Revo3 单手还原魔方",
+      "en": "Revo3 solves a Rubik’s Cube one-handed"
     },
     "caption": {
       "zh": "同一套强化学习策略控制 Revo3 灵巧手，单手还原三个品牌的三阶魔方。分屏画面对比不同打乱状态下的握姿调整和单层转动，右上角标注各段播放速度。",

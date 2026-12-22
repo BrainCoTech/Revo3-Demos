@@ -5,15 +5,35 @@
 <title>Revo3 — Demo Collection</title>
 <meta name="description" content="Revo3 灵巧手演示集合：遥操作、强化学习、模仿学习、触觉、钢琴演奏、抓取生成与第一视角数据处理。">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2310191e'/%3E%3Ctext x='7' y='24' font-size='25' font-family='Georgia' fill='white'%3ER%3C/text%3E%3C/svg%3E">
-<link rel="stylesheet" href="styles.css?v=project-nav-2"><script src="catalog.js?v=project-nav-2" defer></script><script src="app.js?v=project-nav-2" defer></script>
+<link rel="stylesheet" href="styles.css?v=project-nav-2"><script src="catalog.js?v=remove26" defer></script><script src="app.js?v=remove26" defer></script>
 <script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
-</head>
+<link rel="stylesheet" href="v2.css"></head>
 <body>
 <a class="skip" href="#collection" data-zh="跳至演示集合" data-en="Skip to demos">跳至演示集合</a>
 <header class="masthead" id="top">
- <nav class="wrap topnav"><a class="wordmark" href="#top">Revo3<span>.</span></a><div class="nav-right"><a href="https://braincotech.github.io/RevoSim-web/" target="_blank" rel="noopener">RevoSim ↗</a><a href="https://davidlxu.github.io/RevoBench-Web/" target="_blank" rel="noopener">RevoBench ↗</a><div class="languages" aria-label="Language"><button type="button" data-lang="zh" aria-pressed="true">中文</button><span>/</span><button type="button" data-lang="en" aria-pressed="false">EN</button></div></div></nav>
- <div class="wrap intro"><div><p class="eyebrow">BRAINCO · DEXTEROUS MANIPULATION</p><h1>Revo3 <em>in action.</em></h1><p class="intro-copy" data-zh="从人手动作到机器人操作。探索灵巧手的学习、控制与触觉。" data-en="From human motion to robot manipulation. Explore dexterous learning, control and touch.">从人手动作到机器人操作。探索灵巧手的学习、控制与触觉。</p></div><div class="index-mark"><strong>66</strong><span data-zh="段演示 / 9 个细分方向" data-en="DEMOS / 9 DIRECTIONS">段演示 / 9 个细分方向</span></div></div>
+ <nav class="wrap topnav"><a class="wordmark" href="#top">Revo3<span>.</span></a><div class="jump"><a href="#featured" data-zh="精选演示" data-en="Highlights"></a><a href="#collection" data-zh="演示库" data-en="Library"></a><a href="#ecosystem" data-zh="技术生态" data-en="Ecosystem"></a></div><div class="nav-right"><a href="https://braincotech.github.io/RevoSim-web/" target="_blank" rel="noopener">RevoSim ↗</a><a href="https://davidlxu.github.io/RevoBench-Web/" target="_blank" rel="noopener">RevoBench ↗</a><div class="languages" aria-label="Language"><button type="button" data-lang="zh" aria-pressed="true">中文</button><span>/</span><button type="button" data-lang="en" aria-pressed="false">EN</button></div></div></nav>
+<div class="wrap stage" id="featured">
+<div class="visual"><img id="still" src="assets/posters/demo-77.jpg" alt=""></div>
+<div class="lead"><div class="micro"><i></i> BRAINCO &nbsp; / &nbsp; DEXTEROUS MANIPULATION</div>
+<h1>Revo3 <em>in action.</em></h1>
+<h2 id="heroName"></h2>
+<p id="heroCopy"></p>
+<div class="actions"><button id="watch"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M5 3L21 12 5 21Z"/></svg><span data-zh="播放演示" data-en="Play demo"></span><small></small></button><a href="#collection"><span data-zh="全部演示" data-en="All demos"></span> ↓</a></div></div>
+</div>
+<div class="wrap reel"><div class="reelHead"><b data-zh="精选演示" data-en="Highlights"></b><span id="counter"></span><div class="rule"></div><button id="prev" aria-label="Previous highlight">←</button><button id="next" aria-label="Next highlight">→</button></div><div id="strip"></div></div>
 </header>
+<main id="collection" class="wrap collection">
+<div class="libHead"><div><p class="eyebrow">DEMO LIBRARY</p><h2 data-zh="演示库" data-en="Demo library"></h2></div><div class="index-mark"><strong></strong><span data-zh="段演示 · 9 个方向" data-en="demos · 9 categories"></span></div>
+<label class="search"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6"/></svg><input type="search" id="query" autocomplete="off"></label></div>
+ <nav class="category-nav" aria-label="Demo categories" id="categories"></nav>
+<div class="facets"><div id="filters"></div><span id="total" aria-live="polite"></span><button id="clear" data-zh="重置" data-en="Reset"></button></div>
+ <div class="section-heading" hidden><div><p class="eyebrow" id="section-kicker"></p><h2 id="section-title"></h2></div><p id="section-description"></p></div>
+ <div id="empty" hidden data-zh="没有匹配的演示，请尝试其他关键词或重置筛选。" data-en="No matching demos. Try another keyword or reset the filters."></div><div class="collection-body">
+  <nav class="timeline-nav" id="timeline" aria-label="研究时间轴" hidden></nav>
+  <div id="demo-grid" class="demo-grid"></div>
+ </div>
+ <noscript>请启用 JavaScript 浏览中英双语演示集合。Please enable JavaScript to browse the bilingual demo collection.</noscript>
+</main>
 <section class="wrap ecosystem" id="ecosystem" aria-labelledby="ecosystem-title">
  <div class="ecosystem-heading"><div><p class="eyebrow">THE REVO3 ECOSYSTEM</p><h2 id="ecosystem-title" data-zh="仿真与真机生态" data-en="Simulation &amp; Real-Robot Ecosystem">仿真与真机生态</h2></div></div>
  <details class="infra-disclosure" id="simulation-hardware-infra">
@@ -125,14 +145,6 @@
   </div>
  </details>
 </section>
-<main id="collection" class="wrap collection">
- <nav class="category-nav" aria-label="Demo categories" id="categories"></nav>
- <div class="section-heading"><div><p class="eyebrow" id="section-kicker"></p><h2 id="section-title"></h2></div><p id="section-description"></p></div>
- <div class="collection-body">
-  <nav class="timeline-nav" id="timeline" aria-label="研究时间轴" hidden></nav>
-  <div id="demo-grid" class="demo-grid"></div>
- </div>
- <noscript>请启用 JavaScript 浏览中英双语演示集合。Please enable JavaScript to browse the bilingual demo collection.</noscript>
-</main>
+
 <footer class="wrap footer"><a class="wordmark" href="#top">Revo3<span>.</span></a><div class="footer-copy"><p data-zh="灵巧操作 · 学习 · 触觉" data-en="Dexterous manipulation · Learning · Touch">灵巧操作 · 学习 · 触觉</p><p class="visitor-count"><span id="busuanzi_container_site_uv" style="display:none"><span data-zh="本站访客数：" data-en="Visitors: ">本站访客数：</span><span id="busuanzi_value_site_uv"></span><span data-zh=" 人" data-en=""> 人</span></span></p></div><a href="#top" data-zh="返回顶部 ↑" data-en="Back to top ↑">返回顶部 ↑</a></footer>
 </body></html>
