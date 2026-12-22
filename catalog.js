@@ -1751,5 +1751,32 @@ window.DEMOS = [
     "src": "assets/videos/demo-83.mp4",
     "download4k": "assets/videos/demo-83-4k.mp4",
     "poster": "assets/posters/demo-83.jpg"
+  },
+  {
+    "id": "demo-84",
+    "addedAt": "2026-12-18",
+    "path": "RevoBench_B_72s_Web_60fps.mp4",
+    "category": "real-to-sim",
+    "duration": 72,
+    "size": 78142322,
+    "width": 1920,
+    "height": 1080,
+    "codec_name": "h264",
+    "codec_type": "video",
+    "title": {
+      "zh": "RevoBench：灵巧手触觉操作基准",
+      "en": "RevoBench: An Agent-Native Benchmark for Tactile Dexterity"
+    },
+    "caption": {
+      "zh": "这支宣传片展示了 RevoBench 的仿真任务。灵巧手在指间转笔、书写、单手转动魔方，机器人还用筷子夹取食物、安装内存条，并用双手倾斜迷宫引导小球。",
+      "en": "This film introduces RevoBench through simulated tasks. A dexterous hand spins a pen, writes and turns a Rubik’s Cube one-handed. A robot uses chopsticks, installs a memory module and tilts a maze with both hands to guide a ball."
+    },
+    "tag": {
+      "zh": "仿真 · 触觉操作 · 宣传片",
+      "en": "Simulation · tactile dexterity · project film"
+    },
+    "src": "assets/videos/demo-84.mp4",
+    "poster": "assets/posters/demo-84.png",
+    "projectUrl": "https://braincotech.github.io/revobench-web/"
   }
 ];
