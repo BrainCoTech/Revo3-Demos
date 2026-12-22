@@ -25,29 +25,39 @@
  const chronologicalDemos = [...demos].sort((a,b)=>(b.addedAt || '').localeCompare(a.addedAt || ''));
  const monthlyFocus = {
   '2026-05': {
-   zh: '双手抛接', en: 'Bimanual ball passing',
-   detailZh: '在仿真中，一只手抛出小球，另一只手调整接球位置并合拢手指，再将球抛回。',
-   detailEn: 'In simulation, one hand tosses the ball while the other moves into position, closes its fingers to catch it and tosses it back.'
+   zh: '重定向与双手抛接', en: 'Retargeting and bimanual catching',
+   detailZh: '从 Manus 手套动作重定向到双手抛接仿真，展示人手运动映射与双手协同接球。',
+   detailEn: 'From Manus glove retargeting to bimanual catching in simulation, showing motion mapping and coordinated hand-to-hand transfer.'
+  },
+  '2026-07': {
+   zh: '掌内操作与触觉可视化', en: 'In-hand manipulation and tactile visualization',
+   detailZh: '强化学习掌内转球、抓取姿态生成和钢琴训练，与视触觉力响应可视化共同呈现。',
+   detailEn: 'RL in-hand rotation, grasp generation and piano training appear alongside visuotactile force-response visualization.'
   },
   '2026-08': {
-   zh: '掌内旋转', en: 'In-hand rotation',
-   detailZh: '真机通过调整手指与圆柱体的接触位置，在保持抓握的同时转动物体。',
-   detailEn: 'The physical hand shifts its finger contacts to rotate a cylinder while maintaining its grasp.'
+   zh: '抓取泛化与多模态数据', en: 'Grasp generalization and multimodal data',
+   detailZh: '从不同物体位置的双臂抓取，到视触觉形变、六维力和真人示教采集，覆盖操作泛化与数据闭环。',
+   detailEn: 'Bimanual grasping across object positions, visuotactile deformation, 6D force sensing and human-guided data collection cover the manipulation data loop.'
   },
-  '2026-11': {
-   zh: '跨物体操作与 Agent', en: 'Multi-object manipulation and agents',
-   detailZh: 'REVEAL 展示不同物体上的掌内旋转，RevoAgent 把语言指令拆成操作步骤。双手调酒的数据回放则把三路视频与机器人状态对齐。',
-   detailEn: 'REVEAL demonstrates in-hand rotation across objects. RevoAgent breaks language instructions into manipulation steps. A cocktail-making replay aligns three camera views with robot state.'
+  '2026-09': {
+   zh: '重定向、触觉与桌面操作', en: 'Retargeting, touch and tabletop manipulation',
+   detailZh: '手套和第一视角视频驱动动作重定向，触觉回放同步记录接触，机械臂完成桌面抓取与放置。',
+   detailEn: 'Glove and egocentric video drive retargeting, tactile replay records contact, and the arm completes tabletop grasping and placement.'
   },
   '2026-10': {
    zh: '仿真对齐与双手示教', en: 'Simulation alignment and bimanual demonstrations',
-   detailZh: 'RevoSim 将手部运动与触觉响应和真机对照。数据采集演示记录了拧瓶盖、叠积木等任务中双手如何配合。',
-   detailEn: 'RevoSim compares hand motion and tactile responses against the physical hand. Recorded demonstrations show how the hands work together to turn a bottle cap and stack blocks.'
+   detailZh: 'RevoSim 对齐运动学、动力学和触觉响应，双手示教覆盖叠积木、端盘子、工具操作与多种仿真案例。',
+   detailEn: 'RevoSim aligns kinematics, dynamics and tactile response, while bimanual demonstrations cover stacking, tray carrying, tool use and simulation cases.'
   },
-  '2026-09': {
-   zh: '动作重定向与触觉观测', en: 'Motion retargeting and tactile sensing',
-   detailZh: '手套和第一视角视频用于把人手动作映射到 Revo3。掌内转球与挂杯演示则记录了指尖和手掌在操作中的接触。',
-   detailEn: 'Glove tracking and first-person video map human movements onto Revo3. Ball rotation and cup hanging show how contact changes across the fingers and palm.'
+  '2026-11': {
+   zh: '触觉仿真与 Agentic Real to Sim', en: 'Tactile simulation and Agentic Real to Sim',
+   detailZh: '十球触觉、Newton 指尖凝胶、REVEAL 掌内操作与 AgentDex 共同展示触觉建模、强化学习和真实示教重建。',
+   detailEn: 'Tactile probes, Newton fingertip gels, REVEAL in-hand manipulation and AgentDex connect tactile modeling, RL and reconstruction from demonstrations.'
+  },
+  '2026-12': {
+   zh: '强化学习与 RevoAgent', en: 'Reinforcement learning and RevoAgent',
+   detailZh: '强化学习解魔方、MonoCatch 动态接物、RevoSim 触觉仿真与 RevoAgent 多任务规划集中呈现。',
+   detailEn: 'RL cube solving, MonoCatch dynamic catching, RevoSim tactile simulation and RevoAgent multi-task planning take the focus.'
   }
  };
  function selectedDemos(){
