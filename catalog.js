@@ -105,7 +105,7 @@ window.DEMOS = [
   },
   {
     "id": "demo-05",
-    "addedAt": "2026-09-29T01:52:55+08:00",
+    "addedAt": "2026-07-02",
     "path": "优化生成/grasping.mp4",
     "category": "优化生成",
     "duration": 4.933333,
@@ -131,7 +131,7 @@ window.DEMOS = [
   },
   {
     "id": "demo-07",
-    "addedAt": "2026-09-02",
+    "addedAt": "2026-09-03",
     "path": "强化学习/RL-2x-nocap.mp4",
     "category": "强化学习",
     "duration": 43.166667,
@@ -313,7 +313,7 @@ window.DEMOS = [
   },
   {
     "id": "demo-19",
-    "addedAt": "2026-09-29T01:52:55+08:00",
+    "addedAt": "2026-08-26",
     "path": "触觉/lQbPJxGuZ1cUls8AALCtVfNcEGwigAoOfyXU2CIA.mp4",
     "category": "触觉",
     "duration": 58.432,
