@@ -339,7 +339,7 @@ window.DEMOS = [
   },
   {
     "id": "demo-20",
-    "addedAt": "2026-09-29T01:52:55+08:00",
+    "addedAt": "2026-07-22",
     "path": "触觉/revo3-tactile-RL-转球.mp4",
     "category": "触觉",
     "duration": 12.7187,
@@ -603,7 +603,7 @@ window.DEMOS = [
   },
   {
     "id": "demo-33",
-    "addedAt": "2026-09-29T02:15:32+08:00",
+    "addedAt": "2026-09-11",
     "path": "revo3-半圈往复转笔.mp4",
     "duration": 18,
     "size": 3686745,
@@ -629,7 +629,7 @@ window.DEMOS = [
   },
   {
     "id": "demo-34",
-    "addedAt": "2026-09-29T02:17:59+08:00",
+    "addedAt": "2026-07-06",
     "path": "伟钛视触觉可视化.mp4",
     "category": "触觉",
     "duration": 36.4,
