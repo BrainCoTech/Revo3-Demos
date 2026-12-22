@@ -79,7 +79,7 @@ window.DEMOS = [
   },
   {
     "id": "demo-04",
-    "addedAt": "2026-09-29T01:52:55+08:00",
+    "addedAt": "2026-05-07",
     "path": "retargeting/revo3-manus遥操作-对指效果很好.MP4",
     "category": "retargeting",
     "duration": 17.386667,
