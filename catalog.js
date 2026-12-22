@@ -287,7 +287,7 @@ window.DEMOS = [
   },
   {
     "id": "demo-17",
-    "addedAt": "2026-09-29T01:52:55+08:00",
+    "addedAt": "2026-09-11",
     "path": "触觉/hammer_lerobot.mp4",
     "category": "触觉",
     "duration": 15.5,
@@ -395,7 +395,7 @@ window.DEMOS = [
   },
   {
     "id": "demo-22",
-    "addedAt": "2026-09-29T01:52:55+08:00",
+    "addedAt": "2026-09-11",
     "path": "触觉/revosim-挂被子仿真.mp4",
     "category": "触觉",
     "duration": 75.9,
@@ -421,7 +421,7 @@ window.DEMOS = [
   },
   {
     "id": "demo-23",
-    "addedAt": "2026-09-29T01:52:55+08:00",
+    "addedAt": "2026-09-11",
     "path": "触觉/revotron-仿真-lerobot.mp4",
     "category": "触觉",
     "duration": 48.066667,
