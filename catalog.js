@@ -1561,7 +1561,7 @@ window.DEMOS = [
   },
   {
     "id": "demo-76",
-    "addedAt": "2026-12-19",
+    "addedAt": "2026-12-08",
     "path": "demo-76.mp4",
     "category": "强化学习",
     "duration": 104.666667,
