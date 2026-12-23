@@ -1830,5 +1830,57 @@ window.DEMOS = [
     },
     "src": "assets/videos/demo-88.mp4",
     "poster": "assets/posters/demo-88.jpg"
+  },
+  {
+    "id": "demo-89",
+    "addedAt": "2026-12-11",
+    "path": "four_dice_selfcol_audio.mp4",
+    "category": "触觉",
+    "duration": 17.0,
+    "size": 15716278,
+    "width": 1200,
+    "height": 1232,
+    "codec_name": "h264",
+    "codec_type": "video",
+    "title": {
+      "zh": "Revo3 双手四骰子掌内操作与多模态触觉",
+      "en": "Revo3 Bimanual Four-Dice In-Hand Manipulation with Tactile Feedback"
+    },
+    "caption": {
+      "zh": "仿真中，双手 Revo3 灵巧手同时在掌内操控四颗骰子朝目标点数旋转，四周同步展示十指视触觉形变与双掌全手压力分布（有声）。",
+      "en": "In simulation, dual Revo3 dexterous hands simultaneously rotate four dice toward target faces in-hand, flanked by synchronized ten-finger optical tactile images and whole-hand pressure maps (with audio)."
+    },
+    "tag": {
+      "zh": "仿真 · 多模态触觉 · 掌内操作 · 有声",
+      "en": "Simulation · multimodal tactile · in-hand manipulation · Audio"
+    },
+    "src": "assets/videos/demo-89.mp4",
+    "poster": "assets/posters/demo-89.jpg"
+  },
+  {
+    "id": "demo-90",
+    "addedAt": "2026-12-01",
+    "path": "dj_turntable_studio_rtx_audio.mp4",
+    "category": "real-to-sim",
+    "duration": 21.616,
+    "size": 8640280,
+    "width": 1280,
+    "height": 720,
+    "codec_name": "h264",
+    "codec_type": "video",
+    "title": {
+      "zh": "RevoTron 灵巧手 DJ 打碟高保真渲染",
+      "en": "RevoTron Dexterous DJ Turntable Studio Performance"
+    },
+    "caption": {
+      "zh": "高保真 RTX 渲染场景中，RevoTron 搭配 Revo3 灵巧手双臂协作打碟，左手按压打击垫并调节旋钮，右手在黑胶转盘上搓盘切歌（有声）。",
+      "en": "In a studio RTX rendering, RevoTron with Revo3 dexterous hands performs a bimanual DJ set—the left hand triggers illuminated pads and adjusts knobs while the right hand scratches the vinyl turntable (with audio)."
+    },
+    "tag": {
+      "zh": "仿真 · 有声 · 高保真渲染",
+      "en": "Simulation · Audio · high-fidelity rendering"
+    },
+    "src": "assets/videos/demo-90.mp4",
+    "poster": "assets/posters/demo-90.jpg"
   }
 ];
