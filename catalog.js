@@ -1804,5 +1804,31 @@ window.DEMOS = [
     },
     "src": "assets/videos/demo-87.mp4",
     "poster": "assets/posters/demo-87.jpg"
+  },
+  {
+    "id": "demo-88",
+    "addedAt": "2026-12-17",
+    "path": "Revo3钢琴三曲精选_曲名调色版.mp4",
+    "category": "real-to-sim",
+    "duration": 88.73,
+    "size": 46121561,
+    "width": 1920,
+    "height": 1080,
+    "codec_name": "h264",
+    "codec_type": "video",
+    "title": {
+      "zh": "Revo3 真机双手钢琴三曲精选",
+      "en": "Revo3 Real-Robot Bimanual Piano Medley"
+    },
+    "caption": {
+      "zh": "双臂搭载 Revo3 灵巧手在真实钢琴上连续演奏《星际穿越（Cornfield Chase）》（原速）、《西部世界（Westworld）》（原速）与《克罗地亚狂想曲》（1.25 倍速），展现高动态双手协同与多指精准触键（有声）。",
+      "en": "Dual arms with Revo3 dexterous hands perform “Cornfield Chase” (Interstellar, 1×), “Westworld” (1×), and “Croatian Rhapsody” (1.25×) on a real piano, showcasing dynamic bimanual coordination and precise multi-finger keystrokes (with audio)."
+    },
+    "tag": {
+      "zh": "真机 · 有声 · 双手钢琴演奏",
+      "en": "Real robot · Audio · bimanual piano"
+    },
+    "src": "assets/videos/demo-88.mp4",
+    "poster": "assets/posters/demo-88.jpg"
   }
 ];
