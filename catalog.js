@@ -1726,5 +1726,57 @@ window.DEMOS = [
     "src": "assets/videos/demo-84.mp4",
     "poster": "assets/posters/demo-84.png",
     "projectUrl": "https://braincotech.github.io/revobench-web/"
+  },
+  {
+    "id": "demo-85",
+    "addedAt": "2026-12-04",
+    "path": "desk_writing_qiangnaokeji_1.5x.mp4",
+    "category": "强化学习",
+    "duration": 39.583,
+    "size": 10206126,
+    "width": 1280,
+    "height": 720,
+    "codec_name": "h264",
+    "codec_type": "video",
+    "title": {
+      "zh": "RevoTron 桌面手写「强脑科技」",
+      "en": "RevoTron Desk Writing: BrainCo in Chinese"
+    },
+    "caption": {
+      "zh": "仿真中，RevoTron 机械臂与 Revo3 灵巧手协同执笔，通过强化学习策略控制手指与纸面接触，在桌面连续写出「强脑科技」四个汉字，右侧同步展示俯拍视角与实时笔迹轨迹（1.5 倍速）。",
+      "en": "In simulation, a RevoTron arm and Revo3 dexterous hand hold a pen under a reinforcement learning policy to write the four Chinese characters for BrainCo across paper via physical pen-paper contact, paired with an overhead view and live ink traces (1.5× speed)."
+    },
+    "tag": {
+      "zh": "仿真 · 强化学习 · 执笔书写 · 1.5 倍速",
+      "en": "Simulation · reinforcement learning · pen writing · 1.5× speed"
+    },
+    "src": "assets/videos/demo-85.mp4",
+    "poster": "assets/posters/demo-85.jpg"
+  },
+  {
+    "id": "demo-86",
+    "addedAt": "2026-12-09",
+    "path": "brainco_revo3_orbit_1.5x.mp4",
+    "category": "强化学习",
+    "duration": 18.533,
+    "size": 5233058,
+    "width": 1280,
+    "height": 720,
+    "codec_name": "h264",
+    "codec_type": "video",
+    "title": {
+      "zh": "Revo3 MT 强化学习书写「BrainCo Revo3」",
+      "en": "Revo3 MT RL Writing: BrainCo Revo3"
+    },
+    "caption": {
+      "zh": "仿真中，RevoTron 搭载 Revo3 MT 灵巧手以强化学习控制执笔落纸，在桌面连续书写「BrainCo」与「Revo3」两行英文，画面以环绕视角配合右上角俯拍纸面特写呈现（1.5 倍速）。",
+      "en": "In simulation, RevoTron with a Revo3 MT hand uses reinforcement learning to hold a pen and write “BrainCo” and “Revo3” on paper via physical contact ink, shown with an orbiting camera view and an overhead paper inset (1.5× speed)."
+    },
+    "tag": {
+      "zh": "仿真 · 强化学习 · 执笔书写 · 1.5 倍速",
+      "en": "Simulation · reinforcement learning · pen writing · 1.5× speed"
+    },
+    "src": "assets/videos/demo-86.mp4",
+    "poster": "assets/posters/demo-86.jpg"
   }
 ];
