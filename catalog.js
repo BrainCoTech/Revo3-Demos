@@ -1778,5 +1778,31 @@ window.DEMOS = [
     },
     "src": "assets/videos/demo-86.mp4",
     "poster": "assets/posters/demo-86.jpg"
+  },
+  {
+    "id": "demo-87",
+    "addedAt": "2026-12-16",
+    "path": "Roborchestra_1080p_Ensemble.mp4",
+    "category": "real-to-sim",
+    "duration": 70,
+    "size": 35020374,
+    "width": 1920,
+    "height": 1080,
+    "codec_name": "h264",
+    "codec_type": "video",
+    "title": {
+      "zh": "Roborchestra：强脑机器人交响乐团合奏",
+      "en": "Roborchestra: BrainCo Robot Symphony Ensemble"
+    },
+    "caption": {
+      "zh": "多台搭载 Revo3 灵巧手的强脑机器人在金色音乐厅同台合奏，协调演奏圆号、小提琴、钢琴、单簧管、镲与打击乐器，并由机器人指挥引导全场节奏（有声）。",
+      "en": "BrainCo robots equipped with Revo3 dexterous hands perform together in a concert hall, playing French horn, violin, piano, clarinet, cymbals and percussion under a robot conductor (with audio)."
+    },
+    "tag": {
+      "zh": "仿真 · 有声 · 多机乐团合奏",
+      "en": "Simulation · Audio · robot ensemble"
+    },
+    "src": "assets/videos/demo-87.mp4",
+    "poster": "assets/posters/demo-87.jpg"
   }
 ];
